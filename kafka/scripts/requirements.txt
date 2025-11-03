@@ -1,0 +1,17 @@
+# Kafka client for Python
+kafka-python==2.0.2
+
+# Machine Learning
+scikit-learn==1.3.2
+pandas==2.1.4
+numpy==1.26.2
+joblib==1.3.2
+
+# AWS SDK for email notifications (SNS)
+boto3==1.34.10
+
+# Twilio for SMS notifications
+twilio==8.11.1
+
+# HTTP requests for push notifications
+requests==2.31.0
