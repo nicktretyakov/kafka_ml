@@ -97,15 +97,6 @@ checksum = "a23eb6b1614318a8071c9b2521f36b424b2c83db5eb3a0fead4a6c0809af6e61"
 
 [[package]]
 name = "approx"
-version = "0.4.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3f2a05fd1bd10b2527e20a2cd32d8873d115b8b39fe219ee25f42a8aca6ba278"
-dependencies = [
- "num-traits",
-]
-
-[[package]]
-name = "approx"
 version = "0.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cab112f0a86d568ea0e627cc1d6be74a1e9cd55214684db5561995f6dad897c6"
@@ -1758,12 +1749,12 @@ dependencies = [
  "clap",
  "crossbeam-queue",
  "env_logger",
- "linfa 0.7.1",
+ "linfa",
  "linfa-ensemble",
  "linfa-trees",
  "log",
- "ndarray 0.15.6",
- "ndarray-rand 0.14.0",
+ "ndarray 0.16.1",
+ "ndarray-rand",
  "polars",
  "rand",
  "rdkafka",
@@ -1810,29 +1801,15 @@ dependencies = [
 
 [[package]]
 name = "linfa"
-version = "0.7.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "56f9097edc7c89d03d526efbacf6d90914e3a8fa53bd56c2d1489e3a90819370"
-dependencies = [
- "approx 0.4.0",
- "ndarray 0.15.6",
- "num-traits",
- "rand",
- "serde",
- "sprs",
- "thiserror 1.0.69",
-]
-
-[[package]]
-name = "linfa"
 version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d2361c22359417e9b84bacfe81ae77f511b947282c366f141485c2beba8792c6"
 dependencies = [
- "approx 0.5.1",
+ "approx",
  "ndarray 0.16.1",
  "num-traits",
  "rand",
+ "serde",
  "sprs",
  "thiserror 2.0.17",
 ]
@@ -1843,10 +1820,10 @@ version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "56fc70f8517653cf4658d7528e86f9737a4e048b5e936bc526118c88cbc56f69"
 dependencies = [
- "linfa 0.8.0",
+ "linfa",
  "linfa-trees",
  "ndarray 0.16.1",
- "ndarray-rand 0.15.0",
+ "ndarray-rand",
  "rand",
 ]
 
@@ -1856,9 +1833,9 @@ version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e265f1a2233defa4a661a9a0d03723bbe164d83140e9af659aa8dd89dd04fb9f"
 dependencies = [
- "linfa 0.8.0",
+ "linfa",
  "ndarray 0.16.1",
- "ndarray-rand 0.15.0",
+ "ndarray-rand",
 ]
 
 [[package]]
@@ -2006,13 +1983,11 @@ version = "0.15.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "adb12d4e967ec485a5f71c6311fe28158e9d6f4bc4a447b474184d0f91a8fa32"
 dependencies = [
- "approx 0.4.0",
  "matrixmultiply",
  "num-complex",
  "num-integer",
  "num-traits",
  "rawpointer",
- "serde",
 ]
 
 [[package]]
@@ -2021,7 +1996,7 @@ version = "0.16.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "882ed72dce9365842bf196bdeedf5055305f11fc8c03dee7bb0194a6cad34841"
 dependencies = [
- "approx 0.5.1",
+ "approx",
  "matrixmultiply",
  "num-complex",
  "num-integer",
@@ -2030,17 +2005,7 @@ dependencies = [
  "portable-atomic-util",
  "rawpointer",
  "rayon",
-]
-
-[[package]]
-name = "ndarray-rand"
-version = "0.14.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "65608f937acc725f5b164dcf40f4f0bc5d67dc268ab8a649d3002606718c4588"
-dependencies = [
- "ndarray 0.15.6",
- "rand",
- "rand_distr",
+ "serde",
 ]
 
 [[package]]

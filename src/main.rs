@@ -1,10 +1,10 @@
+use linfa::traits::Predict;
+use linfa::traits::Fit;
 use anyhow::{Context, Result};
 use aws_config::BehaviorVersion;
 use aws_sdk_sns::Client as SnsClient;
 use chrono::{Datelike, Timelike, Utc};
-use linfa::param_guard::ParamGuard;
-use linfa::prelude::*;
-use linfa::traits::{Fit, Predict}; // Added Fit trait import to fix compilation error on line 169
+use linfa::Dataset;
 use linfa_trees::{DecisionTree, SplitQuality};
 use log::{error, info};
 use ndarray::{Array1, Array2};
